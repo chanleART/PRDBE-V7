@@ -1,6 +1,6 @@
 # PRDBE-V7 — Figures and Code
 
-This repository contains the figure files and analysis scripts for the PRDBE-V7 manuscript. It is a curated release of the author's working archive: file names are aligned with the manuscript figure numbers, local absolute paths are replaced by configurable paths, and macOS metadata has been removed.
+This repository contains the reference implementation for the topological analysis pipeline and ΔA_inter metric described in the PRDBE-V7 manuscript. Raw fMRI data used in this work are publicly available on OpenNeuro. This is a curated release of the author's working archive: file names are aligned with the manuscript figure numbers, local absolute paths are replaced by configurable paths, and macOS metadata has been removed.
 
 All figures in `figures/` are the author's supplied files, copied byte-for-byte. They were **not** regenerated during this cleanup. **Fig9 is intentionally withheld from this release** (see below).
 
